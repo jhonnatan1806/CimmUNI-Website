@@ -1,246 +1,45 @@
 {
-  "plenarists":[
-    {
-      "name":"Alejandro Jofré",
-      "institution":"CMM, U. Chile",
-      "country":"cl",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Christian Valqui",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Fabian Flores",
-      "institution":"U. Concepción",
-      "country":"cl",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Fabien Cornillier",
-      "institution":"UTEC",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Gonzalo Panizo",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Héctor Ramirez",
-      "institution":"CMM, U. Chile",
-      "country":"cl",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Joel Beltran",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Oswaldo Velásquez",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Percy Fernández",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Rommel Bustinza",
-      "institution":"U. Concepción",
-      "country":"cl",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Rubén Lizarbe",
-      "institution":"UERJ",
-      "country":"br",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Rudy Rosas",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    }
+  "plenarias": [
+    { "name": "Carlos Morales", "institution": "HI3", "country": "", "title": "Shadowable points from a stochastic viewpoint" },
+    { "name": "Elmar Wagner", "institution": "Instituto de Física y Matemáticas, Universidad Michoacana de San Nicolás de Hidalgo", "country": "mx", "title": "Primeros pasos en computación cuántica: propiedades distintivas" },
+    { "name": "Fernando Cukierman", "institution": "Universidad de Buenos Aires", "country": "ar", "title": "Geometría de espacios de formas diferenciales logarítmicas" },
+    { "name": "María Ramos", "institution": "Instituto de Física y Matemáticas, Universidad Michoacana de San Nicolás de Hidalgo", "country": "mx", "title": "Primeros pasos en computación cuántica: propiedades distintivas" },
+    { "name": "Rommel Bustinza", "institution": "Universidad de Concepción", "country": "cl", "title": "Resolviendo un problema de corrientes inducidas no estacionario con el método HDG" }
   ],
-  "speakers":[
-    {
-      "name":"Abraham Muñoz",
-      "institution":"UERJ",
-      "country":"br",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Alessandri Canchoa",
-      "institution":"UNALM",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Alvaro Talavera",
-      "institution":"U. Pacífico",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Andrés Chulluncuy",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Anna Sikov",
-      "institution":"FIEECS, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Benito Ostos",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Christiam Figueroa",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Christopher Salinas",
-      "institution":"IMCA, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Eladio Ocaña",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Enrique Chávez",
-      "institution":"U. Pacífico",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Ernesto Oré",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Helmuth Villavicencio",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Jack Arce",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Joe Palacios",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"John Cotrina",
-      "institution":"U. Pacífico",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Jonathan Farfán",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"José Cerda",
-      "institution":"FIEECS, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"José Ugarte",
-      "institution":"FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Jimmy Támara",
-      "institution":"FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Luis Flores",
-      "institution":"IMCA & FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Orestes Bueno",
-      "institution":"U. Pacífico",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Pablo Cárdenas",
-      "institution":"IMCA, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Ricardo Ramos",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Roland Rabanal",
-      "institution":"PUCP",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Rósulo Pérez",
-      "institution":"FC, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Rubén Félix",
-      "institution":"FIM, UNI",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Sergio Camiz",
-      "institution":"U. Roma",
-      "country":"it",
-      "image":"/images/profile_default.webp"
-    },
-    {
-      "name":"Yboon García",
-      "institution":"U. Pacífico",
-      "country":"pe",
-      "image":"/images/profile_default.webp"
-    }
+  "conferencias": [
+    { "name": "Andrés Chirre", "institution": "Pontificia Universidad Católica del Perú", "country": "pe", "title": "Gaps between Goldbach numbers" },
+    { "name": "Ángel Ramírez", "institution": "Universidad Nacional de Ingeniería – IMCA", "country": "pe", "title": "Aplicación de Wavelets para la Solución Numérica de Problemas de Valor Inicial" },
+    { "name": "Anna Sikov", "institution": "Universidad Nacional de Ingeniería", "country": "pe", "title": "How Do We Handle Mass Points in Small Area Estimation? A Bayesian Missing Data Solution" },
+    { "name": "Carlos Calderón", "institution": "Instituto de Matemática y Ciencias Afines", "country": "pe", "title": "Toward Tractable Conditions for Lower Semicontinuity of Set-Valued Maps: Concepts and Applications" },
+    { "name": "Dimas Abanto", "institution": "Universidad Nacional de Ingeniería", "country": "pe", "title": "Dos modelos del plano hiperbólico" },
+    { "name": "Enrique Chávez", "institution": "Universidad del Pacífico", "country": "pe", "title": "Tiempos de encuentro de caminatas aleatorias y una conjetura de Aldous" },
+    { "name": "Franco Vargas", "institution": "IMPA", "country": "br", "title": "Variedades hiperbólicas con un cociente perímetro-volumen fijo" },
+    { "name": "Héctor Méndez", "institution": "Universidad de Costa Rica", "country": "cr", "title": "Productos sesgados caóticos de operadores en espacios de Fréchet" },
+    { "name": "Helmuth Villavicencio", "institution": "IMCA & Facultad de Ciencias, UNI", "country": "pe", "title": "Functional Characterizations of Expansive Measures" },
+    { "name": "Jhon Astoquillca", "institution": "Universidade de São Paulo", "country": "br", "title": "Random-walk collisions: from unimodular graphs to continuum percolation" },
+    { "name": "Jorge Chávez", "institution": "Pontificia Universidad Católica del Perú", "country": "pe", "title": "Atractores y trampas de colapso: una aplicación de los sistemas dinámicos a las crisis financieras" },
+    { "name": "Manuel Toribio", "institution": "Universidad Nacional de Ingeniería", "country": "pe", "title": "Un viejo problema, nuevas ideas: la primalidad en los enteros gaussianos" },
+    { "name": "Rina Paucar", "institution": "Universidad Nacional de Ingeniería", "country": "pe", "title": "Quartic Châtelet surfaces and Chow groups" },
+    { "name": "Roxana López", "institution": "Universidad Nacional Mayor de San Marcos", "country": "pe", "title": "Structured mathematical model for the introduction of Wolbachia in the Aedes aegypti mosquito population to control Dengue epidemics" },
+    { "name": "Yboon García", "institution": "Universidad del Pacífico", "country": "pe", "title": "Sobre sumas generalizadas y límites de operadores monótonos maximales" }
+  ],
+  "comunicaciones": [
+    { "name": "Adan Salvador", "institution": "Facultad de Ciencias, UNI", "country": "pe", "title": "Calcular primo por primo: la localización de espacios y el grupo π₆(S³)" },
+    { "name": "Cristhian Neyra", "institution": "Universidade Federal de São Carlos", "country": "br", "title": "Boundary Data for K_X(D)-Twisted Higgs Spectral Curves" },
+    { "name": "Diego Yupanqui", "institution": "IMPA", "country": "br", "title": "Ecuaciones Dispersivas: Una introducción a través de la estabilidad de ondas solitarias" },
+    { "name": "Henry Zubieta", "institution": "Universidad Nacional José Faustino Sánchez Carrión", "country": "pe", "title": "Operador de contornos basado en álgebra geométrica y procesamiento espectral" },
+    { "name": "Irán Chávez", "institution": "Instituto de Matemática y Ciencias Afines", "country": "pe", "title": "¿Todo polinomio positivo es suma de cuadrados? Del problema 17 de Hilbert a la optimización polinómica" },
+    { "name": "Jhon Suárez", "institution": "Pontificia Universidad Católica del Perú", "country": "pe", "title": "Algebraic Actions of ℂ and ℂ* on Weighted Projective Spaces" },
+    { "name": "Kriss Gutiérrez", "institution": "Universidad Nacional de Ingeniería", "country": "pe", "title": "¿Cuánta aleatoriedad contiene un estado cuántico?" },
+    { "name": "Lejzer Castro", "institution": "Universidade Federal de São Carlos", "country": "br", "title": "On the Leray Spectral Sequence and Free Group Actions on Finitistic Spaces" },
+    { "name": "Ronald Cárdenas", "institution": "Universidade Estadual de Campinas", "country": "br", "title": "Mallas Adaptativas en Dinámica de Fluidos Computacional" },
+    { "name": "Sidney Durand", "institution": "Universidade Estadual de Campinas", "country": "br", "title": "Modelo de la señalización Wnt en las células del epitelio del colon" }
+  ],
+  "minicursos": [
+    { "name": "Andrés Chulluncuy", "institution": "Instituto de Matemática y Ciencias Afines, UNI", "country": "pe", "title": "Estabilidad topológica, expansividad y propiedad de sombreamiento" },
+    { "name": "Jack Arce", "institution": "Pontificia Universidad Católica del Perú", "country": "pe", "title": "Una introducción a las álgebras de Hopf" },
+    { "name": "John Cotrina", "institution": "Universidad del Pacífico", "country": "pe", "title": "Maximal Elements for Preference Relations: Variational Approach" },
+    { "name": "Luis Rivera", "institution": "Universidade Estadual do Norte Fluminense", "country": "br", "title": "Realidad-Virtualidad y sus Aplicaciones en STEM" },
+    { "name": "Santos Enríquez", "institution": "Universidade Federal de Uberlândia", "country": "br", "title": "Introducción a la solución numérica de ecuaciones diferenciales estocásticas ordinarias y sistemas de EDE" }
   ]
 }

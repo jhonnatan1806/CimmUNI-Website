@@ -84,6 +84,17 @@ export default function Home() {
                     p={2}
                   />
                 </Link>
+                <Link href='https://www.cepre.uni.edu.pe/' isExternal target='_blank'>
+                  <Image
+                    src='/images/logo_cepreuni.png'
+                    alt='logo cepreuni'
+                    rounded='md'
+                    shadow='md'
+                    bg='white'
+                    height={[14, 24]}
+                    p={2}
+                  />
+                </Link>
               </Flex>
             </Flex>
           </Flex>

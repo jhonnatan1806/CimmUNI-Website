@@ -30,3 +30,6 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# Material interno (no publicar)
+Brochure CIMM.pdf
