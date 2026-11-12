@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-us" viewBox="0 0 640 480">
+  <path fill="#fff" d="M0 0h640v480H0z"/>
+  <path fill="#bd3d44" d="M0 0.00h640v36.92H0z"/>
+  <path fill="#bd3d44" d="M0 73.85h640v36.92H0z"/>
+  <path fill="#bd3d44" d="M0 147.69h640v36.92H0z"/>
+  <path fill="#bd3d44" d="M0 221.54h640v36.92H0z"/>
+  <path fill="#bd3d44" d="M0 295.38h640v36.92H0z"/>
+  <path fill="#bd3d44" d="M0 369.23h640v36.92H0z"/>
+  <path fill="#bd3d44" d="M0 443.08h640v36.92H0z"/>
+  <path fill="#192f5d" d="M0 0h256v258.46H0z"/>
+  <g fill="#fff"><circle cx="21.3" cy="25.8" r="6"/><circle cx="64.0" cy="25.8" r="6"/><circle cx="106.7" cy="25.8" r="6"/><circle cx="149.3" cy="25.8" r="6"/><circle cx="192.0" cy="25.8" r="6"/><circle cx="234.7" cy="25.8" r="6"/><circle cx="42.7" cy="51.7" r="6"/><circle cx="85.3" cy="51.7" r="6"/><circle cx="128.0" cy="51.7" r="6"/><circle cx="170.7" cy="51.7" r="6"/><circle cx="213.3" cy="51.7" r="6"/><circle cx="21.3" cy="77.5" r="6"/><circle cx="64.0" cy="77.5" r="6"/><circle cx="106.7" cy="77.5" r="6"/><circle cx="149.3" cy="77.5" r="6"/><circle cx="192.0" cy="77.5" r="6"/><circle cx="234.7" cy="77.5" r="6"/><circle cx="42.7" cy="103.4" r="6"/><circle cx="85.3" cy="103.4" r="6"/><circle cx="128.0" cy="103.4" r="6"/><circle cx="170.7" cy="103.4" r="6"/><circle cx="213.3" cy="103.4" r="6"/><circle cx="21.3" cy="129.2" r="6"/><circle cx="64.0" cy="129.2" r="6"/><circle cx="106.7" cy="129.2" r="6"/><circle cx="149.3" cy="129.2" r="6"/><circle cx="192.0" cy="129.2" r="6"/><circle cx="234.7" cy="129.2" r="6"/><circle cx="42.7" cy="155.1" r="6"/><circle cx="85.3" cy="155.1" r="6"/><circle cx="128.0" cy="155.1" r="6"/><circle cx="170.7" cy="155.1" r="6"/><circle cx="213.3" cy="155.1" r="6"/><circle cx="21.3" cy="180.9" r="6"/><circle cx="64.0" cy="180.9" r="6"/><circle cx="106.7" cy="180.9" r="6"/><circle cx="149.3" cy="180.9" r="6"/><circle cx="192.0" cy="180.9" r="6"/><circle cx="234.7" cy="180.9" r="6"/><circle cx="42.7" cy="206.8" r="6"/><circle cx="85.3" cy="206.8" r="6"/><circle cx="128.0" cy="206.8" r="6"/><circle cx="170.7" cy="206.8" r="6"/><circle cx="213.3" cy="206.8" r="6"/><circle cx="21.3" cy="232.6" r="6"/><circle cx="64.0" cy="232.6" r="6"/><circle cx="106.7" cy="232.6" r="6"/><circle cx="149.3" cy="232.6" r="6"/><circle cx="192.0" cy="232.6" r="6"/><circle cx="234.7" cy="232.6" r="6"/></g>
+</svg>
