@@ -58,6 +58,18 @@ export default function Home() {
               >
                 Envío de Ponencias
               </Link>
+              <Link
+                href='/cronograma'
+                bg='brand.100'
+                color='white'
+                width='fit-content'
+                rounded='md'
+                _hover={{ bg: 'brand.200', textDecoration: 'none' }}
+                px={4}
+                py={2}
+              >
+                Ver Horario
+              </Link>
             </Flex>
             <Flex flexDir='column' gap={4} mt={8}>
               <Heading as='h2'>Patrocinan</Heading>

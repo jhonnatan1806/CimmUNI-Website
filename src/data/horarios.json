@@ -1,100 +1,421 @@
 [
   {
-    "horas":"08:40 - 09:00",
-    "martes":"Inauguración",
-    "miercoles":"",
-    "jueves":"",
-    "viernes":""
+    "id": "martes",
+    "dia": "Martes",
+    "bloques": [
+      {
+        "hora": "08:30 - 09:00",
+        "sesiones": [
+          {
+            "codigo": "Com1",
+            "nombre": "Diego Yupanqui"
+          },
+          {
+            "codigo": "Com2",
+            "nombre": "Cristhian Neyra"
+          }
+        ]
+      },
+      {
+        "hora": "09:00 - 10:10",
+        "sesiones": [
+          {
+            "codigo": "M1",
+            "nombre": "Jack Arce"
+          },
+          {
+            "codigo": "M2",
+            "nombre": "Santos Enríquez"
+          }
+        ]
+      },
+      {
+        "hora": "10:10 - 10:40",
+        "evento": "Coffee break"
+      },
+      {
+        "hora": "10:40 - 11:20",
+        "sesiones": [
+          {
+            "codigo": "CM1",
+            "nombre": "Manuel Toribio"
+          },
+          {
+            "codigo": "CM2",
+            "nombre": "Anna Sikov"
+          }
+        ]
+      },
+      {
+        "hora": "11:20 - 12:00",
+        "sesiones": [
+          {
+            "codigo": "CM3",
+            "nombre": "Enrique Chávez"
+          },
+          {
+            "codigo": "CM4",
+            "nombre": "Victor López Solís"
+          }
+        ]
+      },
+      {
+        "hora": "12:00 - 14:00",
+        "evento": "Almuerzo"
+      },
+      {
+        "hora": "14:00 - 14:40",
+        "sesiones": [
+          {
+            "codigo": "CT1",
+            "nombre": "Helmuth Villavicencio"
+          }
+        ]
+      },
+      {
+        "hora": "14:40 - 15:40",
+        "sesiones": [
+          {
+            "codigo": "P1",
+            "nombre": "Carlos Morales"
+          }
+        ]
+      },
+      {
+        "hora": "15:40 - 16:10",
+        "evento": "Coffee break"
+      },
+      {
+        "hora": "16:10 - 16:50",
+        "sesiones": [
+          {
+            "codigo": "CT2",
+            "nombre": "Andrés Chirre"
+          }
+        ]
+      },
+      {
+        "hora": "16:50 - 17:30",
+        "sesiones": [
+          {
+            "codigo": "CT3",
+            "nombre": "Oswaldo Velásquez"
+          }
+        ]
+      },
+      {
+        "hora": "17:40 - 18:20",
+        "evento": "Inauguración",
+        "detalle": "Sinfónica UNI"
+      },
+      {
+        "hora": "18:20 - 18:50",
+        "evento": "Catering"
+      }
+    ]
   },
   {
-    "horas":"09:00 - 09:25",
-    "martes":"C1",
-    "miercoles":"C8",
-    "jueves":"C15",
-    "viernes":"C22"
+    "id": "miercoles",
+    "dia": "Miércoles",
+    "bloques": [
+      {
+        "hora": "08:30 - 09:00",
+        "sesiones": [
+          {
+            "codigo": "Com3",
+            "nombre": "Henry Zubieta"
+          },
+          {
+            "codigo": "Com4",
+            "nombre": "Kriss Gutiérrez"
+          }
+        ]
+      },
+      {
+        "hora": "09:00 - 10:10",
+        "sesiones": [
+          {
+            "codigo": "M3",
+            "nombre": "John Cotrina"
+          },
+          {
+            "codigo": "M4",
+            "nombre": "Andrés Chulluncuy"
+          }
+        ]
+      },
+      {
+        "hora": "10:10 - 10:40",
+        "evento": "Coffee break"
+      },
+      {
+        "hora": "10:40 - 11:20",
+        "sesiones": [
+          {
+            "codigo": "CM5",
+            "nombre": "Rina Paucar"
+          },
+          {
+            "codigo": "CM6",
+            "nombre": "Luis Flores"
+          }
+        ]
+      },
+      {
+        "hora": "11:20 - 12:00",
+        "sesiones": [
+          {
+            "codigo": "CM7",
+            "nombre": "Jhon Astoquillca"
+          },
+          {
+            "codigo": "CM8",
+            "nombre": "Dimas Abanto"
+          }
+        ]
+      },
+      {
+        "hora": "12:00 - 14:00",
+        "evento": "Almuerzo"
+      },
+      {
+        "hora": "14:00 - 14:40",
+        "sesiones": [
+          {
+            "codigo": "CT4",
+            "nombre": "Jorge Chávez"
+          }
+        ]
+      },
+      {
+        "hora": "14:40 - 15:40",
+        "sesiones": [
+          {
+            "codigo": "P2",
+            "nombre": "Elmar Wagner"
+          }
+        ]
+      },
+      {
+        "hora": "15:40 - 16:10",
+        "evento": "Coffee break"
+      },
+      {
+        "hora": "16:10 - 16:50",
+        "sesiones": [
+          {
+            "codigo": "CT5",
+            "nombre": "Roxana López"
+          }
+        ]
+      },
+      {
+        "hora": "16:50 - 17:30",
+        "sesiones": [
+          {
+            "codigo": "CT6",
+            "nombre": "Franco Vargas"
+          }
+        ]
+      }
+    ]
   },
   {
-    "horas":"09:25 - 09:50",
-    "martes":"C2",
-    "miercoles":"C9",
-    "jueves":"C16",
-    "viernes":"C23"
+    "id": "jueves",
+    "dia": "Jueves",
+    "bloques": [
+      {
+        "hora": "08:00 - 08:30",
+        "sesiones": [
+          {
+            "codigo": "Com5",
+            "nombre": "Sidney Durand"
+          },
+          {
+            "codigo": "Com6",
+            "nombre": "Jhon Suárez"
+          }
+        ]
+      },
+      {
+        "hora": "08:30 - 09:00",
+        "sesiones": [
+          {
+            "codigo": "Com7",
+            "nombre": "Jafer Vito Gutierrez"
+          },
+          {
+            "codigo": "Com8",
+            "nombre": "Adan Salvador"
+          }
+        ]
+      },
+      {
+        "hora": "09:00 - 10:10",
+        "sesiones": [
+          {
+            "codigo": "M1",
+            "nombre": "Jack Arce"
+          },
+          {
+            "codigo": "M2",
+            "nombre": "Santos Enríquez"
+          }
+        ]
+      },
+      {
+        "hora": "10:10 - 10:40",
+        "evento": "Coffee break"
+      },
+      {
+        "hora": "10:40 - 11:20",
+        "sesiones": [
+          {
+            "codigo": "CM9",
+            "nombre": "Héctor Méndez"
+          },
+          {
+            "codigo": "CM10",
+            "nombre": "Carlos Calderón"
+          }
+        ]
+      },
+      {
+        "hora": "11:20 - 12:20",
+        "sesiones": [
+          {
+            "codigo": "P3",
+            "nombre": "Rommel Bustinza"
+          }
+        ]
+      },
+      {
+        "hora": "12:20 - 14:00",
+        "evento": "Almuerzo"
+      },
+      {
+        "hora": "14:00 - 14:40",
+        "sesiones": [
+          {
+            "codigo": "CT7",
+            "nombre": "Yboon García"
+          }
+        ]
+      },
+      {
+        "hora": "14:40 - 15:40",
+        "sesiones": [
+          {
+            "codigo": "P4",
+            "nombre": "Fabián Flores"
+          }
+        ]
+      },
+      {
+        "hora": "15:40 - 16:10",
+        "evento": "Coffee break"
+      },
+      {
+        "hora": "16:10 - 17:30",
+        "sesiones": [
+          {
+            "codigo": "M5",
+            "nombre": "Luis Rivera"
+          }
+        ]
+      }
+    ]
   },
   {
-    "horas":"09:50 - 10:15",
-    "martes":"C3",
-    "miercoles":"C10",
-    "jueves":"C17",
-    "viernes":"C24"
-  },
-  {
-    "horas":"10:15 - 10:25",
-    "martes":"Pausa",
-    "miercoles":"Pausa",
-    "jueves":"Pausa",
-    "viernes":"Pausa"
-  },
-  {
-    "horas":"10:25 - 10:50",
-    "martes":"C4",
-    "miercoles":"C11",
-    "jueves":"C18",
-    "viernes":"C25"
-  },
-  {
-    "horas":"10:50 - 11:15",
-    "martes":"C5",
-    "miercoles":"C12",
-    "jueves":"C19",
-    "viernes":"C26"
-  },
-  {
-    "horas":"11:15 - 12:00",
-    "martes":"P1",
-    "miercoles":"P4",
-    "jueves":"P7",
-    "viernes":"P10"
-  },
-  {
-    "horas":"12:00 - 14:30",
-    "martes":"Almuerzo",
-    "miercoles":"Almuerzo",
-    "jueves":"Almuerzo",
-    "viernes":"Almuerzo"
-  },
-  {
-    "horas":"14:30 - 15:15",
-    "martes":"P2",
-    "miercoles":"P5",
-    "jueves":"P8",
-    "viernes":"P11"
-  },
-  {
-    "horas":"15:15 - 15:40",
-    "martes":"C6",
-    "miercoles":"C13",
-    "jueves":"C20",
-    "viernes":"C27"
-  },
-  {
-    "horas":"15:40 - 16:05",
-    "martes":"C7",
-    "miercoles":"C14",
-    "jueves":"C21",
-    "viernes":"C28"
-  },
-  {
-    "horas":"16:05 - 16:50",
-    "martes":"P3",
-    "miercoles":"P6",
-    "jueves":"P9",
-    "viernes":"P10"
-  },
-  {
-    "horas":"16:50 - 18:00",
-    "martes":"",
-    "miercoles":"",
-    "jueves":"",
-    "viernes":"Clausura"
+    "id": "viernes",
+    "dia": "Viernes",
+    "bloques": [
+      {
+        "hora": "08:00 - 08:30",
+        "sesiones": [
+          {
+            "codigo": "Com9",
+            "nombre": "Ronald Cárdenas"
+          },
+          {
+            "codigo": "Com10",
+            "nombre": "Irán Chávez"
+          }
+        ]
+      },
+      {
+        "hora": "08:30 - 09:00",
+        "sesiones": [
+          {
+            "codigo": "M5",
+            "nombre": "Luis Rivera"
+          }
+        ]
+      },
+      {
+        "hora": "09:00 - 10:10",
+        "sesiones": [
+          {
+            "codigo": "M3",
+            "nombre": "John Cotrina"
+          },
+          {
+            "codigo": "M4",
+            "nombre": "Andrés Chulluncuy"
+          }
+        ]
+      },
+      {
+        "hora": "10:10 - 10:40",
+        "evento": "Coffee break"
+      },
+      {
+        "hora": "10:40 - 11:20",
+        "sesiones": [
+          {
+            "codigo": "CM11",
+            "nombre": "Julian Mejía"
+          },
+          {
+            "codigo": "CM12",
+            "nombre": "José Cerda"
+          }
+        ]
+      },
+      {
+        "hora": "11:20 - 12:20",
+        "sesiones": [
+          {
+            "codigo": "P5",
+            "nombre": "Fernando Cukierman"
+          }
+        ]
+      },
+      {
+        "hora": "12:20 - 14:00",
+        "evento": "Almuerzo"
+      },
+      {
+        "hora": "14:00 - 15:00",
+        "sesiones": [
+          {
+            "codigo": "P6",
+            "nombre": "Harald Helfgott"
+          }
+        ]
+      },
+      {
+        "hora": "15:00 - 15:40",
+        "evento": "Mesa redonda"
+      },
+      {
+        "hora": "15:40 - 16:00",
+        "evento": "Clausura"
+      },
+      {
+        "hora": "16:00 - 16:30",
+        "evento": "Catering"
+      }
+    ]
   }
 ]

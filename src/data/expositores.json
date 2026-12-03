@@ -45,12 +45,6 @@
       "title": "Gaps between Goldbach numbers"
     },
     {
-      "name": "Ángel Ramírez",
-      "institution": "Universidad Nacional de Ingeniería – IMCA",
-      "country": "pe",
-      "title": "Aplicación de Wavelets para la Solución Numérica de Problemas de Valor Inicial"
-    },
-    {
       "name": "Anna Sikov",
       "institution": "Universidad Nacional de Ingeniería",
       "country": "pe",
@@ -147,6 +141,12 @@
       "title": "Structured mathematical model for the introduction of Wolbachia in the Aedes aegypti mosquito population to control Dengue epidemics"
     },
     {
+      "name": "Victor López Solís",
+      "institution": "Universidad Nacional de Barranca",
+      "country": "pe",
+      "title": "Sobre un problema de Nathan Jacobson para superálgebras alternativas"
+    },
+    {
       "name": "Yboon García",
       "institution": "Universidad del Pacífico",
       "country": "pe",
@@ -183,6 +183,12 @@
       "institution": "Instituto de Matemática y Ciencias Afines",
       "country": "pe",
       "title": "¿Todo polinomio positivo es suma de cuadrados? Del problema 17 de Hilbert a la optimización polinómica"
+    },
+    {
+      "name": "Jafer Vito Gutierrez",
+      "institution": "Universidad Nacional de Ingeniería",
+      "country": "pe",
+      "title": "Convexidad en espacios métricos"
     },
     {
       "name": "Jhon Suárez",
