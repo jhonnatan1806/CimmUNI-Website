@@ -4,10 +4,7 @@ import {
   Card,
   CardBody,
   Flex,
-  Grid,
-  GridItem,
   Heading,
-  Image,
   Link,
   Tab,
   TabList,
@@ -20,7 +17,6 @@ import {
 import { Layout } from '@/components/Layout'
 import schedule from '@/data/horarios.json'
 import expositores from '@/data/expositores.json'
-import lines from '@/data/lineasinv.json'
 
 const PDF_HORARIO = '/docs/horario-cimm-uni-2026.pdf'
 
@@ -122,7 +118,7 @@ const Bloque = ({ bloque }) => (
   </Flex>
 )
 
-export default function Cronograma({ dias, lineasinv }) {
+export default function Cronograma({ dias }) {
   return (
     <>
       <Layout>
@@ -205,43 +201,6 @@ export default function Cronograma({ dias, lineasinv }) {
               .
             </Text>
           </Flex>
-
-          <Flex flexDir='column' gap={4}>
-            <Heading as='h2' size='lg'>
-              Líneas de Investigación
-            </Heading>
-            <Grid
-              templateColumns={[
-                'repeat(1, 1fr)',
-                'repeat(2, 1fr)',
-                'repeat(3, 1fr)'
-              ]}
-              gap={4}
-            >
-              {lineasinv.map((item, index) => (
-                <GridItem key={index} m={2}>
-                  <Card userSelect='none'>
-                    <CardBody
-                      display='flex'
-                      flexDir='column'
-                      justifyContent='center'
-                      gap={4}
-                    >
-                      <Image
-                        src={item.image}
-                        alt={item.name}
-                        height={300}
-                        rounded='md'
-                      />
-                      <Heading as='h3' size='xs' textAlign='center' noOfLines={1}>
-                        {item.name}
-                      </Heading>
-                    </CardBody>
-                  </Card>
-                </GridItem>
-              ))}
-            </Grid>
-          </Flex>
         </VStack>
       </Layout>
     </>
@@ -276,8 +235,7 @@ export async function getStaticProps() {
 
   return {
     props: {
-      dias,
-      lineasinv: lines
+      dias
     }
   }
 }
