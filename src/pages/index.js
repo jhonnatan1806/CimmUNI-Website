@@ -70,6 +70,18 @@ export default function Home() {
               >
                 Ver Horario
               </Link>
+              <Link
+                href='/brochure'
+                bg='brand.100'
+                color='white'
+                width='fit-content'
+                rounded='md'
+                _hover={{ bg: 'brand.200', textDecoration: 'none' }}
+                px={4}
+                py={2}
+              >
+                Ver Brochure
+              </Link>
             </Flex>
             <Flex flexDir='column' gap={4} mt={8}>
               <Heading as='h2'>Patrocinan</Heading>
@@ -111,8 +123,8 @@ export default function Home() {
             </Flex>
           </Flex>
           <Image
-            src='/images/banner_cimm_2026.jpeg'
-            alt='banner_cimm_2026'
+            src='/images/flyer_cimm_2026.jpeg'
+            alt='Flyer VI CIMM-UNI 2026'
             rounded='md'
             shadow='md'
             width={['100%', '50%']}
