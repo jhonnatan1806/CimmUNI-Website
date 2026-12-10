@@ -21,7 +21,7 @@
         "sesiones": [
           {
             "codigo": "M1",
-            "nombre": "Jack Arce"
+            "nombre": "John Cotrina"
           },
           {
             "codigo": "M2",
@@ -104,12 +104,12 @@
         ]
       },
       {
-        "hora": "17:40 - 18:20",
+        "hora": "17:40 - 18:23",
         "evento": "Inauguración",
         "detalle": "Sinfónica UNI"
       },
       {
-        "hora": "18:20 - 18:50",
+        "hora": "18:23 - 18:50",
         "evento": "Catering"
       }
     ]
@@ -136,7 +136,7 @@
         "sesiones": [
           {
             "codigo": "M3",
-            "nombre": "John Cotrina"
+            "nombre": "Jack Arce"
           },
           {
             "codigo": "M4",
@@ -255,7 +255,7 @@
         "sesiones": [
           {
             "codigo": "M1",
-            "nombre": "Jack Arce"
+            "nombre": "John Cotrina"
           },
           {
             "codigo": "M2",
@@ -357,7 +357,7 @@
         "sesiones": [
           {
             "codigo": "M3",
-            "nombre": "John Cotrina"
+            "nombre": "Jack Arce"
           },
           {
             "codigo": "M4",
