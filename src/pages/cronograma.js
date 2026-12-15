@@ -67,6 +67,17 @@ const Sesion = ({ sesion }) => {
           <Text as='span' fontWeight='normal' fontSize='xs' color='gray.500'>
             &nbsp;· {tipo.nombre}
           </Text>
+          {sesion.sala && (
+            <Badge
+              ml={2}
+              variant='outline'
+              colorScheme={sesion.sala === 'Auditorio' ? 'orange' : 'gray'}
+              fontSize='0.65em'
+              verticalAlign='middle'
+            >
+              {sesion.sala}
+            </Badge>
+          )}
         </Text>
         {sesion.titulo && (
           <Text fontSize='sm' fontStyle='italic'>

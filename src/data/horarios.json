@@ -8,11 +8,13 @@
         "sesiones": [
           {
             "codigo": "Com1",
-            "nombre": "Diego Yupanqui"
+            "nombre": "Diego Yupanqui",
+            "sala": "R3 123B"
           },
           {
             "codigo": "Com2",
-            "nombre": "Cristhian Neyra"
+            "nombre": "Cristhian Neyra",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -21,11 +23,13 @@
         "sesiones": [
           {
             "codigo": "M1",
-            "nombre": "John Cotrina"
+            "nombre": "John Cotrina",
+            "sala": "R3 123B"
           },
           {
             "codigo": "M2",
-            "nombre": "Santos Enríquez"
+            "nombre": "Santos Enríquez",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -38,11 +42,13 @@
         "sesiones": [
           {
             "codigo": "CM1",
-            "nombre": "Manuel Toribio"
+            "nombre": "Manuel Toribio",
+            "sala": "Auditorio"
           },
           {
             "codigo": "CM2",
-            "nombre": "Anna Sikov"
+            "nombre": "Anna Sikov",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -51,11 +57,13 @@
         "sesiones": [
           {
             "codigo": "CM3",
-            "nombre": "Enrique Chávez"
+            "nombre": "Enrique Chávez",
+            "sala": "R3 123C"
           },
           {
             "codigo": "CM4",
-            "nombre": "Victor López Solís"
+            "nombre": "Victor López Solís",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -68,7 +76,8 @@
         "sesiones": [
           {
             "codigo": "CT1",
-            "nombre": "Helmuth Villavicencio"
+            "nombre": "Helmuth Villavicencio",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -77,7 +86,8 @@
         "sesiones": [
           {
             "codigo": "P1",
-            "nombre": "Carlos Morales"
+            "nombre": "Carlos Morales",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -90,7 +100,8 @@
         "sesiones": [
           {
             "codigo": "CT2",
-            "nombre": "Andrés Chirre"
+            "nombre": "Andrés Chirre",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -99,17 +110,18 @@
         "sesiones": [
           {
             "codigo": "CT3",
-            "nombre": "Oswaldo Velásquez"
+            "nombre": "Oswaldo Velásquez",
+            "sala": "Auditorio"
           }
         ]
       },
       {
-        "hora": "17:40 - 18:23",
+        "hora": "17:40 - 18:20",
         "evento": "Inauguración",
         "detalle": "Sinfónica UNI"
       },
       {
-        "hora": "18:23 - 18:50",
+        "hora": "18:20 - 18:50",
         "evento": "Catering"
       }
     ]
@@ -123,11 +135,13 @@
         "sesiones": [
           {
             "codigo": "Com3",
-            "nombre": "Henry Zubieta"
+            "nombre": "Henry Zubieta",
+            "sala": "R3 123B"
           },
           {
             "codigo": "Com4",
-            "nombre": "Kriss Gutiérrez"
+            "nombre": "Kriss Gutiérrez",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -136,11 +150,13 @@
         "sesiones": [
           {
             "codigo": "M3",
-            "nombre": "Jack Arce"
+            "nombre": "Jack Arce",
+            "sala": "R3 123B"
           },
           {
             "codigo": "M4",
-            "nombre": "Andrés Chulluncuy"
+            "nombre": "Andrés Chulluncuy",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -153,11 +169,13 @@
         "sesiones": [
           {
             "codigo": "CM5",
-            "nombre": "Rina Paucar"
+            "nombre": "Rina Paucar",
+            "sala": "R3 123C"
           },
           {
             "codigo": "CM6",
-            "nombre": "Luis Flores"
+            "nombre": "Luis Flores",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -166,11 +184,13 @@
         "sesiones": [
           {
             "codigo": "CM7",
-            "nombre": "Jhon Astoquillca"
+            "nombre": "Jhon Astoquillca",
+            "sala": "Auditorio"
           },
           {
             "codigo": "CM8",
-            "nombre": "Dimas Abanto"
+            "nombre": "Dimas Abanto",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -183,7 +203,8 @@
         "sesiones": [
           {
             "codigo": "CT4",
-            "nombre": "Jorge Chávez"
+            "nombre": "Jorge Chávez",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -192,7 +213,8 @@
         "sesiones": [
           {
             "codigo": "P2",
-            "nombre": "Elmar Wagner"
+            "nombre": "Elmar Wagner",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -205,7 +227,8 @@
         "sesiones": [
           {
             "codigo": "CT5",
-            "nombre": "Roxana López"
+            "nombre": "Roxana López",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -214,7 +237,8 @@
         "sesiones": [
           {
             "codigo": "CT6",
-            "nombre": "Franco Vargas"
+            "nombre": "Franco Vargas",
+            "sala": "Auditorio"
           }
         ]
       }
@@ -229,11 +253,13 @@
         "sesiones": [
           {
             "codigo": "Com5",
-            "nombre": "Sidney Durand"
+            "nombre": "Sidney Durand",
+            "sala": "R3 123B"
           },
           {
             "codigo": "Com6",
-            "nombre": "Jhon Suárez"
+            "nombre": "Jhon Suárez",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -242,11 +268,13 @@
         "sesiones": [
           {
             "codigo": "Com7",
-            "nombre": "Jafer Vito Gutierrez"
+            "nombre": "Jafer Vito Gutierrez",
+            "sala": "R3 123B"
           },
           {
             "codigo": "Com8",
-            "nombre": "Adan Salvador"
+            "nombre": "Adan Salvador",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -255,11 +283,13 @@
         "sesiones": [
           {
             "codigo": "M1",
-            "nombre": "John Cotrina"
+            "nombre": "John Cotrina",
+            "sala": "R3 123B"
           },
           {
             "codigo": "M2",
-            "nombre": "Santos Enríquez"
+            "nombre": "Santos Enríquez",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -272,11 +302,13 @@
         "sesiones": [
           {
             "codigo": "CM9",
-            "nombre": "Héctor Méndez"
+            "nombre": "Héctor Méndez",
+            "sala": "R3 123C"
           },
           {
             "codigo": "CM10",
-            "nombre": "Carlos Calderón"
+            "nombre": "Carlos Calderón",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -285,7 +317,8 @@
         "sesiones": [
           {
             "codigo": "P3",
-            "nombre": "Rommel Bustinza"
+            "nombre": "Rommel Bustinza",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -298,7 +331,8 @@
         "sesiones": [
           {
             "codigo": "CT7",
-            "nombre": "Yboon García"
+            "nombre": "Yboon García",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -307,7 +341,8 @@
         "sesiones": [
           {
             "codigo": "P4",
-            "nombre": "Fabián Flores"
+            "nombre": "Fabián Flores",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -320,7 +355,8 @@
         "sesiones": [
           {
             "codigo": "M5",
-            "nombre": "Luis Rivera"
+            "nombre": "Luis Rivera",
+            "sala": "Auditorio"
           }
         ]
       }
@@ -335,11 +371,13 @@
         "sesiones": [
           {
             "codigo": "Com9",
-            "nombre": "Ronald Cárdenas"
+            "nombre": "Ronald Cárdenas",
+            "sala": "R3 123B"
           },
           {
             "codigo": "Com10",
-            "nombre": "Irán Chávez"
+            "nombre": "Irán Chávez",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -348,7 +386,8 @@
         "sesiones": [
           {
             "codigo": "M5",
-            "nombre": "Luis Rivera"
+            "nombre": "Luis Rivera",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -357,11 +396,13 @@
         "sesiones": [
           {
             "codigo": "M3",
-            "nombre": "Jack Arce"
+            "nombre": "Jack Arce",
+            "sala": "R3 123B"
           },
           {
             "codigo": "M4",
-            "nombre": "Andrés Chulluncuy"
+            "nombre": "Andrés Chulluncuy",
+            "sala": "R3 123C"
           }
         ]
       },
@@ -374,11 +415,13 @@
         "sesiones": [
           {
             "codigo": "CM11",
-            "nombre": "Julian Mejía"
+            "nombre": "Julian Mejía",
+            "sala": "R3 123C"
           },
           {
             "codigo": "CM12",
-            "nombre": "José Cerda"
+            "nombre": "José Cerda",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -387,7 +430,8 @@
         "sesiones": [
           {
             "codigo": "P5",
-            "nombre": "Fernando Cukierman"
+            "nombre": "Fernando Cukierman",
+            "sala": "Auditorio"
           }
         ]
       },
@@ -400,7 +444,8 @@
         "sesiones": [
           {
             "codigo": "P6",
-            "nombre": "Harald Helfgott"
+            "nombre": "Harald Helfgott",
+            "sala": "Auditorio"
           }
         ]
       },
