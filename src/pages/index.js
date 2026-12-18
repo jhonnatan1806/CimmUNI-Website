@@ -1,10 +1,14 @@
 import { LayoutSimple } from '@/components/Layout'
-import { Flex, Heading, Image, Link, Text } from '@chakra-ui/react'
+import { Box, Flex, Heading, Image, Link, Text } from '@chakra-ui/react'
+import AnuncioMesaRedonda from '@/components/AnuncioMesaRedonda'
 
 export default function Home() {
   return (
     <>
       <LayoutSimple>
+        <Box mb={8}>
+          <AnuncioMesaRedonda />
+        </Box>
         <Flex flexDir={['column', 'row']} gap={4}>
           <Flex flexDir='column' gap={4}>
             <Heading as='h1'>Resumen</Heading>
